@@ -1,0 +1,20 @@
+> GIT
+    > Download : https://git-scm.com/install/windows
+    > Check Version : git --version
+
+    > Git Configuration : 
+        git config --global user.name "Name"
+        git config --global user.email "Email"
+        git config --list
+
+    > Working with GIT : 
+        > git init
+        > touch Demo.txt
+        > git branch -M main
+        > git remote add origin https://github.com/moleeekkk/WS_Deployement.git
+        > git remote -v
+        > git add Demo.txt 
+        > git status
+        > git commit -m "Add : Demo.txt"
+        > git push -u origin main
+        > 
