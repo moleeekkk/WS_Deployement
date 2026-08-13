@@ -17,4 +17,8 @@
         > git status
         > git commit -m "Add : Demo.txt"
         > git push -u origin main
+
+    > Branching : 
+        > git branch feature
+        > git checkout feature
         > 
