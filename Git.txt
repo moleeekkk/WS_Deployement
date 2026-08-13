@@ -20,5 +20,5 @@
 
     > Branching : 
         > git branch feature
-        > git checkout feature
+        > git checkout feature [git switch feature]
         > 
