@@ -1,5 +1,1 @@
 # Workshop - Deployement
-
----
-
-## GIT
